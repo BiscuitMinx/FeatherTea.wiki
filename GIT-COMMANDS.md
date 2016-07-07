@@ -34,7 +34,7 @@ git stash apply
 
 	retreives changes from the stash
 
-git clone <https://github.com/BiscuitMinx/Gamemaker.git>
+git clone <https://github.com/BiscuitMinx/FeatherTea.git>
 
 git remote -v
 
