@@ -17,3 +17,5 @@ This list will be updated once a day at 4 PM everyday.
 -IF this somehow takes off and actually becomes a fully fleshed out thing, we will need a website/email/youtube.
 
 -^Connected with above, proper advertisement too. these are all hypotheticals, i just wanna make a good game here.
+
+-we should have the embalmer as an enemy somewhere just because
