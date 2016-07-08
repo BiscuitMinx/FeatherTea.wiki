@@ -1,6 +1,6 @@
-This list will be updated once a day at 4 PM everyday.   |
+This list will be updated once a day at 4 PM everyday.   
 
-hours spent as of 7-8-2016: 15                           |
+hours spent as of 7-8-2016: 15                           
 
 _________________________________________________________|
 
