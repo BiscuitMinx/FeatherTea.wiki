@@ -3,3 +3,46 @@
 -Removing head from collision shape helps with 2.5D perspective
 
 -make sure obj and rms use physics. make rooms physics worlds
+
+-Lower density=more weight. Walls having a 0.0 or below density will make them unmovable
+
+- three slashes (///) = title (i wouldn't forget this but whatever ima fuckin write it)
+
+-Gamemaker is set up on a grid system, in the top left corner of game maker is position (0,0)
+
+-To move an object to the right, you add to the X position. To move to the left you subtract.
+
+-WHen using physics, use phy_position_x or phy_position_y. Remember to use += or -= otherwise it will just automatically set your position to the given coordinate.
+
+-The y position in game maker is sort of the opposite of what you would think. Up is negative while down is positive. example: To go up you would do phy_position_y -= 4;
+
+-Gamemaker removes events with no actions in them. For collide events just add a code that titles it "Collide" to make sure it isn't removed
+
+-Create event only runs when object is first created
+
+-phy_fixed_rotation = true; makes it so your character doesn't automatically get turned by other objects when collided with. (when using physics)
+
+-Step event fires every single step of the game
+
+-if statements are codes run under a certain condition
+
+____________________________________________________________________________
+
+if () {
+
+}
+
+____________________________________________________________________________
+
+
+- (ord('insert W/A/S/D here'))  is the format for WASD keys as a command check
+
+-Remember to enable the use of views in a room. Remember to enable visible when room starts. 
+
+-View in the room = size of view in room. Port on screen = size of window on your computer
+
+-Port on screen = 3 times view in room size. Halve the view sizes to make camera follow player exactly 
+
+-Instance variables: Available anywhere inside of an object's codes
+
+-Local variables: available only within a singular code
