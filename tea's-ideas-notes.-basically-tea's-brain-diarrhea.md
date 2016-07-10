@@ -1,6 +1,6 @@
 This list will be updated once a day at 4 PM everyday.   
 
-hours spent as of 7-8-2016: 15                           
+hours spent as of 7-10-2016: 20                         
 
 _________________________________________________________|
 
@@ -29,3 +29,7 @@ _________________________________________________________|
 -^Connected with above, proper advertisement too. these are all hypotheticals, i just wanna make a good game here.
 
 -we should have the embalmer as an enemy somewhere just because
+
+-Potential artist consultants and/or assistants: alyssa, monica
+
+-2.5D turns into side-perspective turn based platform-esque combat(?)
