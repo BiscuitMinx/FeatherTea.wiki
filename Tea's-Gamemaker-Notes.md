@@ -46,3 +46,21 @@ ____________________________________________________________________________
 -Instance variables: Available anywhere inside of an object's codes
 
 -Local variables: available only within a singular code
+
+-remember to center sprites
+
+-TURN OFF INTERPOLATE COLORS BETWEEN PIXELS (*coughs in Malachi's general diretcion*)
+
+-Objects with lower depth show in front of objects with a higher depth
+
+-Remember to implement stop animation codes using (and) and not statements
+
+_____________________________________________________________________________
+
+sprite_index
+image_speed
+image_index = 0 is the first image of an animation
+
+_____________________________________________________________________________
+
+
