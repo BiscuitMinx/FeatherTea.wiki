@@ -1,6 +1,6 @@
 This list will be updated once a day at 4 PM everyday.   
 
-hours spent as of 7-11-2016: 25                         
+hours spent as of 7-11-2016: 31                         
 
 _________________________________________________________|
 
