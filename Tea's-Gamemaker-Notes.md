@@ -63,4 +63,33 @@ image_index = 0 is the first image of an animation
 
 _____________________________________________________________________________
 
+-draw event used to draw another sprite with one sprite
+
+-sprite draw = draw a sprite
+
+-subimg draw = drawing a certain sprite of a set
+
+draw_sprite(spr_player_shadow, image_index, x, y);
+
+draw_self, put second to other draw event in order to give it top priority
+
+-If you see a piece of code repeating itsself throughout your game, it'd be good to turn it into a script
+
+-Do not put () after a script when setting it to a variable
+
+-image_blend = c_() sets the color of a sprite
+
+-current += (target - current) * (number);
+
+obj_player.x gives X position of player obj
+
+-point_direction takes 2 points in a room and measures the direction between them. Directions go 360 degrees. Right = 0
+
+-One equal signs(=): Assignment operator, assigns value to a another value. Example var fuckshit = muhlotchee and MS
+
+-TWo equals signs (==): Equivalent to a question. The comparison operator. Checks to see if something is equal to something else.
+
+-lengthdir_(axis here) takes a length and direction and turns it into a speed 
+
+-Sign function returns either 1 or -1
 
