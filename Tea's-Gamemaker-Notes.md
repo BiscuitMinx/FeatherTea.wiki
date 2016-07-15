@@ -93,3 +93,13 @@ obj_player.x gives X position of player obj
 
 -Sign function returns either 1 or -1
 
+-instance_destroy, destroys object.
+
+-instance_create, very important shit. will use it all the time
+
+-Inheritance= If an object has an event, and a child object does not, it will inherit the create event. For example, if i make an object that has a collide event with a wall and an enemy and make it the parent of my player object, my player object will also collide with the walls and enemies.
+
+-depth = -y            is OP
+
+-Switch statement: Asks what the value of something is, then takes that value and triggers something else
+
