@@ -1,0 +1,1 @@
+Step event = Event that is constantly running. Things within this event will always be checked for. For example, you put movement commands in here, because you always want to be able to access your movements.
